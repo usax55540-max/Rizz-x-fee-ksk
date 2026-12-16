@@ -5,7 +5,7 @@ from telegram.ext import (ApplicationBuilder, CommandHandler, MessageHandler,
                            CallbackQueryHandler, ContextTypes, filters)
 
 # ================== CONFIG ==================
-BOT_TOKEN = "9018707467:AAG6REJRn-xCMIs_twxWC8cDTY26INFFihc"
+BOT_TOKEN = "9048836098:AAFQW6WooJk1DZINF7adjXhN8CeSjBFWEtc"
 PORT = int(os.environ.get("PORT", 10000))
 DATA_FILE = "bot_data.json"
 STOP_SECRET = "Hackerbaby"
